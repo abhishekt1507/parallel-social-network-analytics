@@ -1,0 +1,10 @@
+^C:\USERS\91701\DESKTOP\PARALLEL SOCIAL NETWORK\CMAKELISTS.TXT
+setlocal
+"C:\Program Files\CMake\bin\cmake.exe" "-SC:/Users/91701/Desktop/Parallel Social Network" "-BC:/Users/91701/Desktop/Parallel Social Network/build" --check-stamp-file "C:/Users/91701/Desktop/Parallel Social Network/build/CMakeFiles/generate.stamp"
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal & call :cmErrorLevel %errorlevel% & goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd

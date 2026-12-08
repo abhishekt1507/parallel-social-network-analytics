@@ -1,0 +1,3 @@
+C:/Users/91701/Desktop/Parallel Social Network/build/CMakeFiles/graph_engine.dir
+C:/Users/91701/Desktop/Parallel Social Network/build/CMakeFiles/ALL_BUILD.dir
+C:/Users/91701/Desktop/Parallel Social Network/build/CMakeFiles/ZERO_CHECK.dir
